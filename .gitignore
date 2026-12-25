@@ -153,5 +153,7 @@ vite.config.ts.timestamp-*
 
 # Nx (https://nx.dev/)
 .nx/cache
+
+.DS_Store
 .nx/workspace-data
 .nx/migrate-runs
